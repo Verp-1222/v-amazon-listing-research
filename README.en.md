@@ -1,5 +1,8 @@
 # Amazon listing research by SKU
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-listing-research)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Amazon listing research by SKU — Collect marketplace, SKU facts and keywords, supplying missing templates; analyze sourced titles and bullets separately from assumptions; export per-SKU titles, five bullets and search terms in a workbook and verify lengths and bytes

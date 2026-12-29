@@ -1,5 +1,8 @@
 # 亚马逊 Listing 创作
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-listing-research)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 亚马逊 Listing 创作 — 收集站点、SKU 事实和关键词，缺失则给模板；分析可核实竞品标题和五点，区分事实与推测；逐 SKU 输出标题、五点和搜索词工作簿，回读检查字数与字节
